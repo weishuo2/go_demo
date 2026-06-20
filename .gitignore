@@ -1,0 +1,20 @@
+# 编译产物
+*.exe
+*.out
+*-bin
+partwget-bin
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 测试临时文件
+/tmp/
+*.tmp
